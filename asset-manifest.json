@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.js": "/begin-router/static/js/main.0ab95812.js",
+    "static/js/846.1f65bbcf.chunk.js": "/begin-router/static/js/846.1f65bbcf.chunk.js",
+    "static/js/208.870a8728.chunk.js": "/begin-router/static/js/208.870a8728.chunk.js",
+    "static/js/348.2765e2e1.chunk.js": "/begin-router/static/js/348.2765e2e1.chunk.js",
+    "static/js/657.5486b865.chunk.js": "/begin-router/static/js/657.5486b865.chunk.js",
+    "static/media/Porshe.jpg": "/begin-router/static/media/Porshe.18fdbaf63fe1f74392d3.jpg",
+    "static/media/Tayota.jpg": "/begin-router/static/media/Tayota.0bf6af3b4617b8d6d3a4.jpg",
+    "static/media/Audi.jpg": "/begin-router/static/media/Audi.3e207e64ae400cd665ef.jpg",
+    "static/media/BMW.webp": "/begin-router/static/media/BMW.7dd1662ab1cfb3b747a1.webp",
+    "index.html": "/begin-router/index.html",
+    "main.0ab95812.js.map": "/begin-router/static/js/main.0ab95812.js.map",
+    "846.1f65bbcf.chunk.js.map": "/begin-router/static/js/846.1f65bbcf.chunk.js.map",
+    "208.870a8728.chunk.js.map": "/begin-router/static/js/208.870a8728.chunk.js.map",
+    "348.2765e2e1.chunk.js.map": "/begin-router/static/js/348.2765e2e1.chunk.js.map",
+    "657.5486b865.chunk.js.map": "/begin-router/static/js/657.5486b865.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.0ab95812.js"
+  ]
+}

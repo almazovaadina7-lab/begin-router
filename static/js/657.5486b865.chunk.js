@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[657],{450(a,t,s){s.r(t),s.d(t,{default:()=>h});s(43);const e=s.p+"static/media/Tayota.0bf6af3b4617b8d6d3a4.jpg";var i=s(579);const h=()=>(0,i.jsxs)("div",{children:[(0,i.jsx)("h2",{children:"Tayota"}),(0,i.jsx)("img",{style:{width:"500px",height:"300px"},src:e,alt:"Tayota"})]})}}]);
+//# sourceMappingURL=657.5486b865.chunk.js.map
